@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> min_hyeok 게시판</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        /* 상단 내비게이션 바 */
+        header {
+            background-color: #444;
+            color: white;
+            padding: 10px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        header nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 0.9rem;
+        }
+        /* 메인 콘텐츠 영역 */
+        main {
+            padding: 40px 100px;
+        }
+        h2 {
+            margin-bottom: 30px;
+        }
+        /* 게시판 테이블 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th {
+            border-top: 2px solid #000;
+            border-bottom: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+            font-size: 0.9rem;
+        }
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">&lt;/&gt; min_hyeok 게시판</div>
+    <nav>
+        <a href="/login">로그인</a>
+        <a href="/register">회원가입</a>
+    </nav>
+</header>
+
+<main>
+    <h2>게시판</h2>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 20%;">작성자</th>
+                <th style="width: 60%;">제목</th>
+                <th style="width: 20%;">등록일</th>
+            </tr>
+        </thead>
+        <tbody id="post-list">
+            <tr>
+                <td>관리자</td>
+                <td>게시판 테스트 글입니다.</td>
+                <td>2026-02-22</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
+
+</body>
+</html>
